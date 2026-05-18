@@ -1,7 +1,7 @@
 ﻿using Android.App;
 using Android.Runtime;
 
-namespace SchoolApp
+namespace SchoolAPP
 {
     [Application]
     public class MainApplication : MauiApplication

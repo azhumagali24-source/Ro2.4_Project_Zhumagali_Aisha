@@ -1,4 +1,4 @@
-﻿namespace SchoolApp
+﻿namespace SchoolAPP
 {
     public partial class AppShell : Shell
     {

@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
 
-namespace SchoolApp
+namespace SchoolAPP
 {
     public static class MauiProgram
     {
